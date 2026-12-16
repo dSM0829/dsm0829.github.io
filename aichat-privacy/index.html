@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moa Privacy Policy</title>
+<style>body{font-family:-apple-system,system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.7;color:#222}h1{font-size:1.6rem}h2{font-size:1.1rem;margin-top:1.6em}a{color:#06f}table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px solid #ddd;padding:6px 8px;vertical-align:top;text-align:left}</style>
+</head><body>
+<h1>Moa Privacy Policy &amp; Terms / 모아 개인정보처리방침·이용약관</h1>
+<p>Last updated / 최종 업데이트: 2026-12-16</p>
+
+<h2>Summary / 요약</h2>
+<p>Moa is an Android app where you chat with an AI character about your day and it drafts a diary entry from what you said. There is no sign-up or login. Your chats, diary and memories are saved on your device, not on our servers. To write replies and diary drafts, the text you send (and a photo, if you attach one) passes through our server to an AI provider, is processed, and is not stored there. It is not used to train AI.</p>
+<p>모아는 AI 캐릭터에게 오늘 이야기를 하면 그 말로 일기 초안을 써 주는 안드로이드 앱입니다. 가입이나 로그인이 없습니다. 대화·일기·기억은 우리 서버가 아니라 기기에 저장됩니다. 답과 일기 초안을 만들 때만, 보낸 글(사진을 붙이면 사진도)이 우리 서버를 거쳐 AI 제공자에게 가서 처리되고, 그곳에 저장되지 않습니다. AI 학습에 쓰지 않습니다.</p>
+
+<h2>On your device / 기기에 있는 것</h2>
+<p>Your chats, diary entries, memories (short notes about you that you can see and delete in the app), photos you attach, your character, level and settings are kept on your device until you delete them.</p>
+<p>If Android backup is on, Android includes your diary, character, memories and settings in your own Google account backup. Your chat history and photos are not included in that backup; they are only on your device and in backup files you export yourself. The developer has no access to your Google backup.</p>
+<p>대화, 일기, 기억(앱에서 보고 지울 수 있는 나에 대한 짧은 메모), 붙인 사진, 캐릭터·레벨·설정은 지울 때까지 기기에 있습니다.</p>
+<p>안드로이드 백업이 켜져 있으면 일기·캐릭터·기억·설정이 사용자의 Google 계정 백업에 들어갑니다. 대화 기록과 사진은 그 백업에 넣지 않으며, 기기와 직접 내보낸 백업 파일에만 있습니다. 개발자는 사용자의 Google 백업에 접근할 수 없습니다.</p>
+
+<h2>What our server keeps / 우리 서버에 두는 것</h2>
+<p>Our server (Cloudflare Workers) keeps only what it needs to run the app:</p>
+<ul>
+<li>An anonymous ID created by Firebase Anonymous Authentication (no name, email or phone number)</li>
+<li>A one-way hash of the device's app-specific Android ID, so free daily limits are not reset by reinstalling (the original ID is never sent)</li>
+<li>Daily chat energy use and rewarded ad records</li>
+<li>Premium purchase status (a hash of the Google Play purchase token, plan, state and expiry)</li>
+<li>Reports you choose to send about an AI reply (that reply and your one message before it), kept for 30 days to improve filtering, without your ID</li>
+<li>Counters with no personal information (for example, how many times the crisis guide was shown)</li>
+</ul>
+<p>Your chats, diary, memories and photos are not stored on our server.</p>
+<p>우리 서버(Cloudflare Workers)는 앱을 돌리는 데 필요한 것만 둡니다.</p>
+<ul>
+<li>Firebase 익명 인증이 만든 익명 ID(이름·이메일·전화번호 없음)</li>
+<li>앱 전용 안드로이드 ID를 되돌릴 수 없게 바꾼 값(해시) — 다시 설치해도 하루 무료 한도가 다시 생기지 않게. 원래 ID는 보내지 않습니다</li>
+<li>하루 대화 에너지 사용량과 보상형 광고 기록</li>
+<li>Premium 구매 상태(Google Play 구매 토큰의 해시·상품·상태·만료일)</li>
+<li>사용자가 직접 보낸 AI 답 신고(그 답과 바로 앞 내 말 1개) — 필터 개선에 쓰며 ID 없이 30일 보관</li>
+<li>개인을 알 수 없는 집계 숫자(예: 위기 안내가 뜬 횟수)</li>
+</ul>
+<p>대화·일기·기억·사진은 우리 서버에 저장하지 않습니다.</p>
+
+<h2>Who processes your data / 처리를 맡기는 곳</h2>
+<table>
+<tr><th>Provider / 제공자</th><th>What / 항목</th><th>Why / 목적</th><th>Where / 나라</th><th>Kept / 보관</th></tr>
+<tr><td>Anthropic</td><td>Messages, attached photo, saved memories, recent chat / 보낸 글·사진·기억·최근 대화</td><td>Write replies, diary drafts and memory notes / 답·일기 초안·기억 메모 만들기</td><td>USA / 미국</td><td>Not used for training; kept only as the provider's API terms require / 학습에 쓰지 않음, API 약관이 정한 만큼만</td></tr>
+<tr><td>OpenAI</td><td>Messages and photo (backup replies), your message text (safety check) / 보낸 글·사진(예비 답), 내 말(안전 검사)</td><td>Backup when the main AI is down; detecting crisis and unsafe content / 주 AI 장애 때 예비, 위기·위험 내용 감지</td><td>USA / 미국</td><td>Not used for training; kept only as the provider's API terms require / 학습에 쓰지 않음, API 약관이 정한 만큼만</td></tr>
+<tr><td>Cloudflare</td><td>Requests pass through our server; the server data listed above / 요청이 거쳐 감, 위 서버 자료</td><td>Run the app server / 앱 서버 운영</td><td>Global network / 전 세계 망</td><td>As listed above / 위와 같음</td></tr>
+<tr><td>Google (Firebase)</td><td>Anonymous ID / 익명 ID</td><td>Sign in without an account / 계정 없는 로그인</td><td>USA / 미국</td><td>Until deleted / 지울 때까지</td></tr>
+<tr><td>Google (AdMob), Yandex</td><td>Advertising ID, device and usage data (free users) / 광고 ID·기기·이용 정보(무료 이용자)</td><td>Show and measure ads / 광고 표시·측정</td><td>USA, Russia / 미국·러시아</td><td>Per their policies / 각 정책</td></tr>
+<tr><td>Google Play</td><td>Purchase / 구매</td><td>Subscriptions / 구독</td><td>USA / 미국</td><td>Per Google's policy / Google 정책</td></tr>
+</table>
+<p>You can avoid AI processing by not sending messages; the diary can be written by hand without the AI. 메시지를 보내지 않으면 AI 처리가 일어나지 않으며, 일기는 AI 없이 직접 쓸 수 있습니다.</p>
+
+<h2>Permissions / 권한</h2>
+<p>The app asks for the camera only when you choose to take a photo to attach. Photos you choose come through the Android photo picker, so the app does not read your whole photo library. Notifications are asked only if you turn on reminders. The app asks for no location, contacts, microphone or phone permission.</p>
+<p>카메라 권한은 사진을 찍어 붙이기를 고를 때만 요청합니다. 고르는 사진은 안드로이드 사진 선택 창을 거치므로 사진첩 전체를 읽지 않습니다. 알림 권한은 알림을 켤 때만 요청합니다. 위치·연락처·마이크·전화 권한은 요청하지 않습니다.</p>
+
+<h2>Advertising / 광고</h2>
+<p>Free users see small native ads at the end of some lists (chats, diary, memories, customize, Me tab) and can choose to watch a rewarded ad for more chat energy. There are no ads in the chat screen and no full-screen ads. Ad providers may collect device identifiers and usage data to show and measure ads. Where required, the app asks for your consent, and you can change it in the app. Your chats, diary and memories are never shared with ad providers and are never used to choose ads. For users in Russia, ads come only from Yandex.</p>
+<p>무료 이용자에게는 일부 목록 끝(대화 목록·일기·기억·꾸미기·나 탭)에 작은 네이티브 광고가 보이고, 원하면 보상형 광고를 보고 대화 에너지를 더 받을 수 있습니다. 대화 화면과 전면 광고는 없습니다. 광고 제공자는 광고 표시와 측정을 위해 기기 식별자와 이용 정보를 수집할 수 있습니다. 필요한 지역에서는 동의를 묻고 앱에서 바꿀 수 있습니다. 대화·일기·기억은 광고 제공자와 공유하지 않으며 광고를 고르는 데 쓰지 않습니다. 러시아 이용자에게는 Yandex 광고만 나옵니다.</p>
+<p>Google: https://policies.google.com/privacy · Yandex: https://yandex.com/legal/confidential/</p>
+
+<h2>Purchases / 구입</h2>
+<p>Premium (weekly, monthly or yearly subscription) removes ads, gives more chat energy and "Think deeper" answers, and is processed by Google Play. It renews until you cancel it in Google Play. Our server checks the purchase with Google Play to turn Premium on. The developer does not see your payment details.</p>
+<p>Premium(주·월·연 구독)은 광고를 없애고 대화 에너지를 넉넉하게 하며 '깊게 생각하기'를 쓸 수 있게 하고, Google Play를 통해 처리됩니다. Google Play에서 해지할 때까지 자동 갱신됩니다. Premium을 켜기 위해 우리 서버가 Google Play에 구매를 확인합니다. 개발자는 결제 정보를 볼 수 없습니다.</p>
+
+<h2 id="delete">Deleting your data / 데이터 삭제</h2>
+<p>In the app: Me → Your records → Erase everything removes your chats, diary, memories, character, level and settings from your device. You can also delete single chats, diary entries and memories. Deleting the app removes everything it stored on your device. Backup files you exported stay where you saved them.</p>
+<p>To delete the server data linked to your anonymous ID (usage, purchase status) or a report you sent, email tmdals999@gmail.com with the support number shown in the app's contact email. We delete it within 30 days.</p>
+<p>앱에서: 나 → 기록 관리 → 모두 지우기로 기기의 대화·일기·기억·캐릭터·레벨·설정을 지웁니다. 대화·일기·기억 하나씩도 지울 수 있습니다. 앱을 지우면 기기에 저장한 것이 모두 지워집니다. 직접 내보낸 백업 파일은 저장한 곳에 남습니다.</p>
+<p>익명 ID에 연결된 서버 자료(사용량·구매 상태)나 보낸 신고를 지우려면 앱 문의 메일에 나오는 지원 번호와 함께 tmdals999@gmail.com 으로 알려 주세요. 30일 안에 지웁니다.</p>
+
+<h2>Security / 안전</h2>
+<p>Data is sent over encrypted connections (HTTPS). The app can be locked with your device lock. Backup files you export are not encrypted, so keep them somewhere safe.</p>
+<p>자료는 암호화된 연결(HTTPS)로 보냅니다. 앱은 기기 잠금으로 잠글 수 있습니다. 내보낸 백업 파일은 암호화하지 않으니 안전한 곳에 두세요.</p>
+
+<h2>Age / 나이</h2>
+<p>Moa is for adults 18 and older. The app asks for your birth year and month at the first launch and cannot be used by people under 18. We do not knowingly collect data from children.</p>
+<p>모아는 만 18세 이상만 쓸 수 있습니다. 첫 실행에서 태어난 연·월을 묻고, 18세 미만은 쓸 수 없습니다. 아동의 자료를 알고 수집하지 않습니다.</p>
+
+<section id="terms">
+  <h2>Terms of Use / 이용약관</h2>
+  <p>Moa is provided as is, without warranties, to the extent the law allows.</p>
+  <p>Moa is an AI character, not a person. Its answers can be wrong, and it does not replace advice from a doctor, counselor, lawyer or other professional. If you are in danger or crisis, contact local emergency services. Please check important information yourself.</p>
+  <p>Do not use Moa to create illegal, harmful or sexual content, to harass others, or to try to break its safety rules. You are responsible for the content you enter or attach and for having the right to use it.</p>
+  <p>Google Play's terms also apply to your download and purchases. Subscription cancellations and refunds are handled by Google Play.</p>
+  <p>Contact: tmdals999@gmail.com</p>
+  <p>모아는 있는 그대로 제공되며, 법이 허용하는 범위에서 어떠한 보증도 하지 않습니다.</p>
+  <p>모아는 사람이 아닌 AI 캐릭터입니다. 답이 틀릴 수 있으며 의사·상담사·변호사 등 전문가의 조언을 대신하지 않습니다. 위험하거나 위기 상황이면 지역 긴급 전화로 연락하세요. 중요한 내용은 직접 확인해 주세요.</p>
+  <p>불법·해롭거나 성적인 내용을 만들거나, 다른 사람을 괴롭히거나, 안전 규칙을 깨려는 데 쓰지 마세요. 입력하거나 붙이는 자료에 대한 권리와 책임은 사용자에게 있습니다.</p>
+  <p>다운로드와 구매에는 Google Play 약관도 적용됩니다. 구독 해지와 환불은 Google Play에서 처리합니다.</p>
+  <p>문의: tmdals999@gmail.com</p>
+</section>
+
+<h2>Changes / 변경</h2>
+<p>If this policy changes, we update this page and the date above. 이 방침이 바뀌면 이 페이지와 위 날짜를 고칩니다.</p>
+
+<h2>Contact / 문의</h2>
+<p>tmdals999@gmail.com · Developer / 개발자: VISM STUDIO</p>
+<p>Open source licenses / 오픈소스 라이선스: <a href="https://dsm0829.github.io/aichat-licenses/">https://dsm0829.github.io/aichat-licenses/</a></p>
+</body></html>
