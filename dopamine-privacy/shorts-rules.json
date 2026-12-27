@@ -1,0 +1,12 @@
+{
+  "com.google.android.youtube": [
+    "com.google.android.youtube:id/reel_watch_fragment_root",
+    "com.google.android.youtube:id/reel_player_underlay",
+    "com.google.android.youtube:id/reel_player_page_container"
+  ],
+  "com.instagram.android": [
+    "com.instagram.android:id/root_clips_layout",
+    "com.instagram.android:id/clips_linear_layout_container",
+    "com.instagram.android:id/clips_media_component"
+  ]
+}
